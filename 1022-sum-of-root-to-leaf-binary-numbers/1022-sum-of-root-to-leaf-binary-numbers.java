@@ -17,15 +17,16 @@ class Solution {
     int res;
     public int sumRootToLeaf(TreeNode root) {
         res = 0;
-        dfs(root, "");
+        dfs(root, 0);
         return res;
     }
-    private void dfs(TreeNode root, String binary) {
+    private void dfs(TreeNode root, int num) {
         if(root == null) return;
+        num = num*2 + root.val;
         if(root.left == null && root.right == null) {
-            res += Integer.parseInt(binary + root.val, 2);
+            res += num;
         }
-        dfs(root.left, binary + root.val);
-        dfs(root.right, binary + root.val);
+        dfs(root.left, num);
+        dfs(root.right, num);
     }
 }
