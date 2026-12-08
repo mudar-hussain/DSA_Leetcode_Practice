@@ -1,7 +1,6 @@
 class SummaryRanges {
-    List<List<Integer>> res;
+    List<int[]> res;
     Set<Integer> set;
-    boolean isValid = false;
 
     public SummaryRanges() {
         res = new ArrayList<>();
@@ -9,31 +8,28 @@ class SummaryRanges {
     }
     
     public void addNum(int value) {
-        if(set.contains(value)) return;
-        isValid = false;
-        set.add(value);
-        res.add(new ArrayList<>(Arrays.asList(value, value)));
+        if(!set.add(value)) return;
+        int i = 0;
+        while(i<res.size() && res.get(i)[1] < value) i++;
+
+        boolean mergeLeft = i>0 && res.get(i-1)[1] == value - 1L;
+        boolean mergeRight = i<res.size() && res.get(i)[0] == value + 1L;
+
+        if(mergeLeft && mergeRight) {
+            res.get(i-1)[1] = res.get(i)[1];
+            res.remove(i);
+        } else if (mergeLeft) {
+            res.get(i-1)[1] = value;
+        } else if (mergeRight) {
+            res.get(i)[0] = value;
+        } else {
+            res.add(i, new int[]{value, value});
+        }
+
     }
     
     public int[][] getIntervals() {
-        if(!isValid) {
-            res.sort((a,b) -> a.get(0) == b.get(0) ? Integer.compare(a.get(1), b.get(1)) : Integer.compare(a.get(0), b.get(0)));
-            for(int i = 0; i<res.size()-1; i++) {
-                if(res.get(i).get(1)>res.get(i+1).get(0)) {
-                    res.get(i).set(1, Math.max(res.get(i).get(1), res.get(i+1).get(1)));
-                    res.remove(i+1);
-                    i -= 1;
-                } else if (res.get(i).get(1)==res.get(i+1).get(0) || res.get(i).get(1)+1==res.get(i+1).get(0)) {
-                    res.get(i).set(1, res.get(i+1).get(1));
-                    res.remove(i+1);
-                    i -= 1;
-                }
-            }
-            isValid = true;
-        }
-        return res.stream()
-                .map(row -> row.stream().mapToInt(Integer::intValue).toArray())
-                .toArray(int[][]::new);
+        return res.toArray(new int[0][]);
     }
 }
 
