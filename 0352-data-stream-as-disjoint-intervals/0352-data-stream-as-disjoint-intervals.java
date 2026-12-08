@@ -1,11 +1,15 @@
 class SummaryRanges {
     List<List<Integer>> res;
+    Set<Integer> set;
 
     public SummaryRanges() {
         res = new ArrayList<>();
+        set = new HashSet<>();
     }
     
     public void addNum(int value) {
+        if(set.contains(value)) return;
+        set.add(value);
         res.add(new ArrayList<>(Arrays.asList(value, value)));
     }
     
