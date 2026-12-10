@@ -14,31 +14,28 @@
  * }
  */
 class Solution {
-    public TreeNode lcaDeepestLeaves(TreeNode root) {
-        return dfs(root).node;
-    }
-
-    private Result dfs(TreeNode root) {
-        if (root == null) return new Result(root, 0);
-
-        Result left = dfs(root.left);
-        Result right = dfs(root.right);
-        if (left.depth > right.depth) {
-            return new Result(left.node, left.depth+1);
-        } else if(right.depth > left.depth) {
-            return new Result(right.node, right.depth+1);
-        } else {
-            return new Result(root, left.depth + 1);
-        }
-        
-    }
-
-    public class Result {
-        TreeNode node;
+    public class Res {
+        TreeNode root;
         int depth;
-        Result(TreeNode node, int depth) {
-            this.node = node;
+        Res(TreeNode root, int depth) {
+            this.root = root;
             this.depth = depth;
         }
+    }
+    public TreeNode lcaDeepestLeaves(TreeNode root) {
+        return dfs(root).root;
+    }
+    private Res dfs(TreeNode root) {
+        if(root == null) return new Res(root, 0);
+        Res left = dfs(root.left);
+        Res right = dfs(root.right);
+        if(left.depth > right.depth) {
+            return new Res(left.root, left.depth+1);
+        } else if(left.depth < right.depth) {
+            return new Res(right.root, right.depth+1);
+        } else {
+            return new Res(root, left.depth+1);
+        }
+
     }
 }
