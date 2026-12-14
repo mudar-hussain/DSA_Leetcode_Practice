@@ -4,10 +4,9 @@ class Solution {
         int min = Integer.MAX_VALUE;
         Arrays.sort(arr);
         for(int i = 1; i<arr.length; i++) {
-            if(Math.abs(arr[i] - arr[i-1]) < min) {
-                res.clear();
-                min = Math.abs(arr[i] - arr[i-1]);
-            }
+            min = Math.min(min, Math.abs(arr[i] - arr[i-1]));
+        }
+        for(int i = 1; i<arr.length; i++) {
             if(Math.abs(arr[i] - arr[i-1]) == min) {
                 res.add(Arrays.asList(arr[i-1], arr[i]));
             }
