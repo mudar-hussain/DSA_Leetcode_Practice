@@ -14,16 +14,15 @@
  * }
  */
 class Solution {
-    List<Long> sum;
+    Queue<Long> pq;
     public long kthLargestLevelSum(TreeNode root, int k) {
-        sum = new ArrayList<>();
-        bfs(root);
-        if(sum.size()<k) return -1;
-        Collections.sort(sum, Collections.reverseOrder());
-        return sum.get(k-1);
+        pq = new PriorityQueue<>();
+        bfs(root, k);
+        if(pq.size()<k) return -1;
+        return pq.poll();
                
     }
-    private void bfs(TreeNode root) {
+    private void bfs(TreeNode root, int k) {
         if(root == null) return;
         Queue<TreeNode> q = new ArrayDeque<>();
         q.offer(root);
@@ -36,7 +35,8 @@ class Solution {
                 if(curr.left != null) q.offer(curr.left);
                 if(curr.right != null) q.offer(curr.right);
             }
-            sum.add(currSum);
+            pq.offer(currSum);
+            while(pq.size()>k) pq.poll();
         }
     }
 }
