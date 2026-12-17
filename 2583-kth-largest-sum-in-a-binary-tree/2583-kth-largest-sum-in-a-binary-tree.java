@@ -36,7 +36,7 @@ class Solution {
                 if(curr.right != null) q.offer(curr.right);
             }
             pq.offer(currSum);
-            while(pq.size()>k) pq.poll();
+            while(pq.size()>k) pq.remove();
         }
     }
 }
