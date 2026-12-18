@@ -14,23 +14,22 @@
  * }
  */
 class Solution {
+    int depth;
+    int res;
     public int deepestLeavesSum(TreeNode root) {
-        int res = 0;
-        if(root == null) return res;
-        Queue<TreeNode> q = new ArrayDeque<>();
-        q.offer(root);
-        while(!q.isEmpty()) {
-            int size = q.size();
-            int currSum = 0;
-            while(size-- > 0) {
-                TreeNode node = q.poll();
-                currSum += node.val;
-                if(node.left != null) q.offer(node.left);
-                if(node.right != null) q.offer(node.right);
-            }
-            res = currSum;
-        }
+        depth = 0;
+        res = 0;
+        dfs(root, 1);
         return res;
-        
+    }
+    private void dfs(TreeNode root, int level){
+        if(root == null) return;
+        if(level == depth) res += root.val;
+        if(level > depth) {
+            depth = level;
+            res = root.val;
+        }
+        dfs(root.left, level+1);
+        dfs(root.right, level+1);
     }
 }
