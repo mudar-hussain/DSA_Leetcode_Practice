@@ -14,25 +14,14 @@
  * }
  */
 class Solution {
+    int sum = 0;
     public TreeNode convertBST(TreeNode root) {
-        convertBST(root, 0);
+        if(root == null) return null;
+        convertBST(root.right);
+        sum += root.val;
+        root.val = sum;
+        convertBST(root.left);
         return root;
-    }
-    
-    public int convertBST(TreeNode root, int sum) {
-        if(root == null) return 0;
-        if(root.left == null && root.right == null) {
-            root.val += sum;
-            return root.val;
-        }
-        if(root.right != null) {
-            root.val += convertBST(root.right, sum);
-        } else {
-            root.val += sum;
-        }
-        if(root.left != null) {
-            return convertBST(root.left, root.val);
-        }
-        return root.val;
+        
     }
 }
