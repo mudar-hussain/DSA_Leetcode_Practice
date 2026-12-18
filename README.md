@@ -650,6 +650,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1306-jump-game-iii](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1306-jump-game-iii) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [2059-minimum-operations-to-convert-number](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2059-minimum-operations-to-convert-number) |
@@ -809,6 +810,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
@@ -836,6 +838,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1306-jump-game-iii](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1306-jump-game-iii) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
@@ -866,6 +869,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
