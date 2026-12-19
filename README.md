@@ -643,6 +643,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0112-path-sum) |
@@ -792,6 +793,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -829,6 +831,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [0079-word-search](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -858,6 +861,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
