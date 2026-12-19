@@ -14,26 +14,13 @@
  * }
  */
 class Solution {
-    Stack<Integer> st;
     public boolean isSymmetric(TreeNode root) {
-        st = new Stack<>();
-        fillStack(root.left);
-        return validateStack(root.right);
+        return isSymmetric(root.left, root.right);
+        
     }
-    private void fillStack(TreeNode root) {
-        if(root == null) {
-            st.push(-101);
-            return;
-        }
-        fillStack(root.left);
-        fillStack(root.right);
-        st.push(root.val);
-    }
-    private boolean validateStack(TreeNode root) {
-        if(root == null) {
-            if(st.pop() == -101) return true;
-            else return false;
-        }
-        return root.val == st.pop() && validateStack(root.left) && validateStack(root.right);
+    public boolean isSymmetric(TreeNode left, TreeNode right) {
+        if(left == null && right == null) return true;
+        if(left == null || right == null) return false;
+        return left.val == right.val && isSymmetric(left.left, right.right) && isSymmetric(left.right, right.left);
     }
 }
