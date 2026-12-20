@@ -226,6 +226,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [0646-maximum-length-of-pair-chain](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0907-sum-of-subarray-minimums](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0918-maximum-sum-circular-subarray](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0918-maximum-sum-circular-subarray) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1696-jump-game-vi](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1696-jump-game-vi) |
@@ -826,6 +827,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Depth-First Search
@@ -860,6 +862,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1306-jump-game-iii](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1306-jump-game-iii) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
@@ -897,6 +900,7 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1302-deepest-leaves-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1302-deepest-leaves-sum) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Stack
@@ -1146,4 +1150,5 @@ Lines of Code:  [![](https://tokei.rs/b1/github/mudar-hussain/DSA_Practice?categ
 | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/0508-most-frequent-subtree-sum) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/mudar-hussain/DSA_Leetcode_Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 <!---LeetCode Topics End-->
